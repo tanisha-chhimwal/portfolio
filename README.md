@@ -18,3 +18,10 @@ Skills: Python, Pandas, Matplotlib, Real-World Projects
 ✅ Python for Data Science – IBM | Cognitive Class (July 2025)  
 Skills: Python, Pandas, Matplotlib, Data Manipulation  
 [Certificate Link](https://courses.cognitiveclass.ai/certificates/e5b7a785c32d48e2a715015aeb32fd6a)
+
+---
+
+✅ Data Science & Analytics – HP (Aug 2025)
+Skills: Data Analytics, Excel, Business Intelligence, Reporting
+[Certificate Link](https://www.life-global.org/certificate/0de62716-d223-4aaf-a625-38b3630e96e8)
+
